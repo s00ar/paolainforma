@@ -21,13 +21,32 @@ const dateLabel = new Intl.DateTimeFormat(locale, { dateStyle: 'long', timeZone:
 const monthLabel = new Intl.DateTimeFormat(locale, { year: 'numeric', month: 'long', timeZone: 'UTC' });
 const currentMonth = () => new Date(romeDate.format(new Date()).slice(0, 7) + '-01T00:00:00Z');
 const dateKey = date => date.toISOString().slice(0, 10);
+const mercatiniDates = [
+  '2026-11-28','2026-11-29','2026-12-04','2026-12-05','2026-12-06',
+  '2026-12-08','2026-12-11','2026-12-12','2026-12-13',
+  '2026-12-18','2026-12-19','2026-12-20','2026-12-21','2026-12-22','2026-12-23',
+  '2026-12-26','2026-12-28','2026-12-29','2026-12-30',
+];
 const calendarSeed = [{
   date: '2026-11-07',
   title: t('ui.ffe50a4e29'),
   location: "Quartiere Rocchetta, Paola",
   description: t('msg.6e4cf404e6'),
   href: './noticias.html#san-martino-2026',
-}];
+}, {
+  date: '2026-12-05', time: '17:00', title: t('news.villaggio.title'),
+  location: t('news.villaggio.location'), description: t('news.villaggio.calendar'),
+  href: './noticias.html#villaggio-natale-2026',
+}, {
+  date: '2026-12-07', title: t('calendar.immacolata.eve'),
+  location: t('calendar.locations.paola'), description: t('calendar.immacolata.eveDescription'),
+}, {
+  date: '2026-12-08', title: t('calendar.immacolata.day'),
+  location: t('calendar.locations.paola'), description: t('calendar.immacolata.dayDescription'),
+}, ...mercatiniDates.map(date => ({
+  date, title: t('news.mercatini.title'), location: t('news.mercatini.location'),
+  description: t('news.mercatini.calendar'), href: './noticias.html#mercatini-natale-2026',
+}))];
 
 const requested = new URLSearchParams(location.search).get('fecha') || '';
 const requestedDay = /^[0-9]{4}-[0-9]{2}-[0-9]{2}$/.test(requested) ? new Date(requested) : null;

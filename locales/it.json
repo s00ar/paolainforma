@@ -568,5 +568,27 @@
     "other": "{count} posti liberi"
   },
   "form.languagePending": "La lingua del testo potrà essere salvata dopo la pubblicazione dei permessi aggiornati.",
-  "editorial.article": "Articolo"
+  "editorial.article": "Articolo",
+  "news.published": "Evento locale ·",
+  "news.december5": "5 dicembre 2026",
+  "news.november28": "28 novembre 2026",
+  "news.calendarLink": "Vedi le date nel calendario",
+  "news.villaggio.title": "Il Villaggio di Natale",
+  "news.villaggio.body": "Il Villaggio di Natale inaugura sabato 5 dicembre alle ore 17:00 al Parco Europa di Paola. La locandina annuncia la partecipazione del Comitato Paola Sud, del CSC – Cricca Sette Canali, che celebra 50 anni, di Expression Dance, Stareinsieme e Brave Ragazze.",
+  "news.villaggio.source": "Fonte: locandina dell'evento · Parco Europa, Paola",
+  "news.villaggio.location": "Parco Europa, Paola",
+  "news.villaggio.calendar": "Inaugurazione del Villaggio di Natale alle 17:00.",
+  "news.villaggio.imageAlt": "Locandina dell'inaugurazione del Villaggio di Natale a Paola, il 5 dicembre 2026",
+  "news.mercatini.title": "Mercatini di Natale a Paola – Corso Roma",
+  "news.mercatini.body": "La magia delle feste arriva nella città del Santo e trasforma Corso Roma in un percorso di luci e tradizioni, tra le caratteristiche casette natalizie e tante idee regalo.",
+  "news.mercatini.schedule": "Aperture: dal 28 novembre al 17 dicembre nei fine settimana (venerdì, sabato e domenica); dal 18 al 23 dicembre tutti i giorni. Aperture straordinarie: 8, 26, 28, 29 e 30 dicembre.",
+  "news.mercatini.source": "A cura dell'Associazione ASD Spulciando, con il patrocinio del Comune di Paola.",
+  "news.mercatini.location": "Corso Roma, Paola",
+  "news.mercatini.calendar": "Mercatini aperti secondo il calendario indicato nella notizia.",
+  "news.mercatini.imageAlt": "Locandina dei Mercatini di Natale a Paola, Corso Roma, dal 28 novembre al 30 dicembre 2026",
+  "calendar.locations.paola": "Paola",
+  "calendar.immacolata.eve": "Vigilia della festa dell'Immacolata",
+  "calendar.immacolata.eveDescription": "Giornata festiva segnalata per il 7 dicembre in occasione della festa dell'Immacolata.",
+  "calendar.immacolata.day": "Immacolata Concezione",
+  "calendar.immacolata.dayDescription": "Festa dell'Immacolata Concezione, ricorrenza nazionale in Italia."
 }

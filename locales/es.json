@@ -568,5 +568,27 @@
     "other": "{count} lugares libres"
   },
   "form.languagePending": "El idioma del texto podrá guardarse cuando se publiquen los permisos actualizados.",
-  "editorial.article": "Artículo"
+  "editorial.article": "Artículo",
+  "news.published": "Evento local ·",
+  "news.december5": "5 de diciembre de 2026",
+  "news.november28": "28 de noviembre de 2026",
+  "news.calendarLink": "Ver las fechas en el calendario",
+  "news.villaggio.title": "El Villaggio di Natale",
+  "news.villaggio.body": "El Villaggio di Natale se inaugura el sábado 5 de diciembre a las 17:00 en Parco Europa, Paola. El cartel anuncia la participación del Comitato Paola Sud, el CSC – Cricca Sette Canali, que celebra 50 años, Expression Dance, Stareinsieme y Brave Ragazze.",
+  "news.villaggio.source": "Fuente: cartel del evento · Parco Europa, Paola",
+  "news.villaggio.location": "Parco Europa, Paola",
+  "news.villaggio.calendar": "Inauguración del Villaggio di Natale a las 17:00.",
+  "news.villaggio.imageAlt": "Cartel de inauguración del Villaggio di Natale en Paola, el 5 de diciembre de 2026",
+  "news.mercatini.title": "Mercadillos de Navidad en Paola – Corso Roma",
+  "news.mercatini.body": "La magia de las fiestas llega a la ciudad del Santo y convierte Corso Roma en un recorrido de luces y tradiciones, entre las características casitas navideñas y muchas ideas para regalar.",
+  "news.mercatini.schedule": "Aperturas: del 28 de noviembre al 17 de diciembre, los fines de semana (viernes, sábado y domingo); del 18 al 23 de diciembre, todos los días. Aperturas extraordinarias: 8, 26, 28, 29 y 30 de diciembre.",
+  "news.mercatini.source": "Organizados por la asociación ASD Spulciando, con el patrocinio del Ayuntamiento de Paola.",
+  "news.mercatini.location": "Corso Roma, Paola",
+  "news.mercatini.calendar": "Mercadillos abiertos según el calendario indicado en la noticia.",
+  "news.mercatini.imageAlt": "Cartel de los Mercadillos de Navidad en Paola, Corso Roma, del 28 de noviembre al 30 de diciembre de 2026",
+  "calendar.locations.paola": "Paola",
+  "calendar.immacolata.eve": "Víspera de la Inmaculada",
+  "calendar.immacolata.eveDescription": "Día festivo señalado para el 7 de diciembre con motivo de la festividad de la Inmaculada.",
+  "calendar.immacolata.day": "Inmaculada Concepción",
+  "calendar.immacolata.dayDescription": "Festividad de la Inmaculada Concepción, festivo nacional en Italia."
 }

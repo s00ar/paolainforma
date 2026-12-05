@@ -568,5 +568,27 @@
     "other": "{count} seats available"
   },
   "form.languagePending": "The text language can be saved after the updated permissions are published.",
-  "editorial.article": "Article"
+  "editorial.article": "Article",
+  "news.published": "Local event ·",
+  "news.december5": "5 December 2026",
+  "news.november28": "28 November 2026",
+  "news.calendarLink": "See the dates in the calendar",
+  "news.villaggio.title": "Il Villaggio di Natale",
+  "news.villaggio.body": "Il Villaggio di Natale opens on Saturday, 5 December at 17:00 at Parco Europa in Paola. The poster announces the participation of Comitato Paola Sud, CSC – Cricca Sette Canali, celebrating its 50th anniversary, Expression Dance, Stareinsieme and Brave Ragazze.",
+  "news.villaggio.source": "Source: event poster · Parco Europa, Paola",
+  "news.villaggio.location": "Parco Europa, Paola",
+  "news.villaggio.calendar": "Opening of Il Villaggio di Natale at 17:00.",
+  "news.villaggio.imageAlt": "Poster for the opening of Il Villaggio di Natale in Paola on 5 December 2026",
+  "news.mercatini.title": "Christmas Markets in Paola – Corso Roma",
+  "news.mercatini.body": "The festive spirit arrives in the city of the Saint, turning Corso Roma into a trail of lights and traditions, with charming Christmas chalets and plenty of gift ideas.",
+  "news.mercatini.schedule": "Opening dates: weekends (Friday, Saturday and Sunday) from 28 November to 17 December; every day from 18 to 23 December. Extra openings: 8, 26, 28, 29 and 30 December.",
+  "news.mercatini.source": "Organised by ASD Spulciando, with the patronage of the Municipality of Paola.",
+  "news.mercatini.location": "Corso Roma, Paola",
+  "news.mercatini.calendar": "Christmas Markets open on the dates listed in this post.",
+  "news.mercatini.imageAlt": "Poster for the Christmas Markets in Paola, Corso Roma, from 28 November to 30 December 2026",
+  "calendar.locations.paola": "Paola",
+  "calendar.immacolata.eve": "Eve of the Feast of the Immaculate Conception",
+  "calendar.immacolata.eveDescription": "A local holiday is marked for 7 December in connection with the Feast of the Immaculate Conception.",
+  "calendar.immacolata.day": "Feast of the Immaculate Conception",
+  "calendar.immacolata.dayDescription": "The Feast of the Immaculate Conception, a national public holiday in Italy."
 }
