@@ -37,17 +37,23 @@ export function connectEditorial(firestore, database) {
   if (!editorialEnabled) return;
   api = firestore;
   db = database;
-  if (byId('blog-posts')) api.onSnapshot(api.query(api.collection(db, 'webBlogPosts'), api.where('published', '==', true)), snapshot => {
-    const posts = rows(snapshot).sort((a, b) => b.updatedAt - a.updatedAt);
-    byId('blog-posts').replaceChildren(...posts.map(post => {
+  const feed = byId('blog-posts');
+  if (!feed) return;
+  const localNews = Array.from(feed.querySelectorAll('article[id]'), card => ({
+    card, date: Date.parse(card.querySelector('time').dateTime + 'T00:00:00+01:00')
+  }));
+  api.onSnapshot(api.query(api.collection(db, 'webBlogPosts'), api.where('published', '==', true)), snapshot => {
+    const blogNews = rows(snapshot).map(post => {
       const card = el('article', undefined, "news-card card-copy");
       const details = el('details');
       details.append(el('summary', t('msg.1078b4db9b')), el('p', post.body, 'blog-body'));
       card.append(el('small', 'BLOG'), el('h3', post.title), el('p', post.summary), details);
       attachTranslation(card,'webBlogPosts/'+post.id,post,{title:card.querySelector('h3'),summary:card.querySelector(':scope > p'),body:card.querySelector('.blog-body')},{editorial:true});
-      return card;
-    }));
-  }, () => { byId('blog-posts').replaceChildren(); });
+      return {card, date: post.updatedAt};
+    });
+    const news = [...localNews, ...blogNews].sort((a, b) => b.date - a.date);
+    feed.replaceChildren(...news.map(item => item.card));
+  }, () => feed.replaceChildren(...localNews.map(item => item.card)));
 }
 
 export async function setEditorialSession(user) {

@@ -1,7 +1,7 @@
 import {setContentSession} from './content-language.js';
 import { t, locale } from './i18n.js';
 import {firebaseConfig} from './firebase-config.js?v=20261118-i18n';
-import {connectEditorial,setEditorialSession} from './editorial.js?v=20261125-drivers';
+import {connectEditorial,setEditorialSession} from './editorial.js?v=20261205-news-order';
 const jobs=document.getElementById('trabajo')?await import('./jobs.js?v=20261118-i18n'):null;
 const market=document.getElementById('tienda')?await import('./market.js?v=20261118-i18n'):null;
 const rentals=document.getElementById('alquileres')?await import('./rentals.js?v=20261118-i18n'):null;
